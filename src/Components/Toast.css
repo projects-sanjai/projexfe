@@ -1,0 +1,101 @@
+.projex-toast-stack {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 4000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 360px;
+    pointer-events: none;
+}
+
+.projex-toast {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: #FFFFFF;
+    border: 1px solid #E7E5E4;
+    border-left: 4px solid #EA580C;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(41, 37, 36, 0.12);
+    color: #292524;
+    font-size: 14px;
+    font-weight: 500;
+    animation: projexToastIn 0.25s ease;
+}
+
+.projex-toast span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.projex-toast svg {
+    flex-shrink: 0;
+}
+
+.projex-toast-success {
+    border-left-color: #16A34A;
+}
+
+.projex-toast-success svg {
+    color: #16A34A;
+}
+
+.projex-toast-error {
+    border-left-color: #DC2626;
+}
+
+.projex-toast-error svg {
+    color: #DC2626;
+}
+
+.projex-toast-info {
+    border-left-color: #2563EB;
+}
+
+.projex-toast-info svg {
+    color: #2563EB;
+}
+
+.projex-toast-close {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #78716C;
+    cursor: pointer;
+}
+
+.projex-toast-close:hover {
+    background: #F5F5F4;
+    color: #292524;
+}
+
+@keyframes projexToastIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .projex-toast-stack {
+        top: 16px;
+        left: 16px;
+        right: 16px;
+        max-width: none;
+    }
+}

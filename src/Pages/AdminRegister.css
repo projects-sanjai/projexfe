@@ -1,0 +1,98 @@
+
+.admin-register-success {
+    max-width: 460px;
+}
+
+.created-workspace-details {
+    margin: 25px 0;
+    padding: 22px;
+    border: 1px solid #FED7AA;
+    border-radius: 12px;
+    background: #FFFAF5;
+    text-align: center;
+}
+
+.workspace-success-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #EA580C;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.created-workspace-details h2 {
+    margin: 0 0 10px;
+    color: #292524;
+    font-size: 21px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.created-workspace-details > p {
+    color: #78716C;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.created-workspace-code {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 20px 0;
+    padding: 12px;
+    border: 1px dashed #FDBA74;
+    border-radius: 9px;
+    background: #FFFFFF;
+}
+
+.created-workspace-code strong {
+    color: #C2410C;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    overflow-wrap: anywhere;
+}
+
+.created-workspace-code button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 12px;
+    border: none;
+    border-radius: 7px;
+    background: #EA580C;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.created-workspace-code button:hover {
+    background: #C2410C;
+}
+
+.workspace-code-note {
+    margin-bottom: 0;
+    font-size: 11px !important;
+}
+
+.admin-register-success > .login-button {
+    margin-top: 5px;
+}
+
+.admin-register-success .login-footer p {
+    line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+    .created-workspace-details {
+        padding: 16px;
+    }
+
+    .created-workspace-code strong {
+        font-size: 17px;
+        letter-spacing: 2px;
+    }
+}

@@ -1,0 +1,628 @@
+
+/* =========================================
+   PROJEX - KANBAN BOARD
+   Premium Clean - Warm Neutral Theme
+========================================= */
+
+.kanban-page {
+    width: 100%;
+    min-height: 100%;
+    padding: 26px;
+    box-sizing: border-box;
+    background: #FFFBF7;
+    color: #292524;
+}
+
+/* =========================================
+   PREMIUM PAGE HEADING
+========================================= */
+
+.kanban-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    padding: 23px 25px;
+    margin-bottom: 24px;
+    background: #FFFFFF;
+    border: 1px solid #F5E6D3;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(41, 37, 36, 0.035);
+    flex-wrap: wrap;
+}
+
+.kanban-heading-main {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.kanban-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    background: #FFF0E6;
+    color: #EA580C;
+    border-radius: 13px;
+}
+
+.kanban-heading-content {
+    min-width: 0;
+}
+
+.kanban-eyebrow {
+    display: block;
+    margin-bottom: 5px;
+    color: #EA580C;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.kanban-heading-content h2 {
+    margin: 0;
+    color: #292524;
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+}
+
+.kanban-heading-content p {
+    margin: 6px 0 0;
+    color: #78716C;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Refresh Button */
+
+.kanban-refresh-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    background: #EA580C;
+    color: #FFFFFF;
+    border: 1px solid #EA580C;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.kanban-refresh-btn:hover {
+    background: #C2410C;
+    border-color: #C2410C;
+    transform: translateY(-1px);
+}
+
+.kanban-refresh-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =========================================
+   SEARCH AND FILTERS
+========================================= */
+
+.kanban-filters {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 12px;
+    flex-wrap: wrap;
+}
+
+.kanban-search,
+.kanban-project-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 46px;
+    padding: 0 14px;
+    background: #FFFFFF;
+    border: 1px solid #E7E0D8;
+    border-radius: 10px;
+    color: #78716C;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kanban-search {
+    flex: 1;
+    min-width: 220px;
+}
+
+.kanban-search input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #292524;
+    font-size: 13px;
+}
+
+.kanban-search input::placeholder {
+    color: #A8A29E;
+}
+
+.kanban-project-filter select {
+    min-width: 150px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #292524;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.kanban-search:focus-within,
+.kanban-project-filter:focus-within {
+    border-color: #EA580C;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.08);
+}
+
+.kanban-clear-search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+    border: none;
+    background: transparent;
+    color: #78716C;
+    cursor: pointer;
+}
+
+.kanban-reset-filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #FED7AA;
+    border-radius: 9px;
+    background: #FFF7ED;
+    color: #C2410C;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.kanban-reset-filter:hover {
+    background: #FFEDD5;
+}
+
+.kanban-results-info {
+    margin: 0 0 16px;
+    color: #78716C;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* =========================================
+   LOADING
+========================================= */
+
+.kanban-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    gap: 12px;
+    color: #78716C;
+}
+
+.kanban-loading svg {
+    color: #EA580C;
+    animation: kanban-spin 1s linear infinite;
+}
+
+.kanban-loading p {
+    margin: 0;
+    font-size: 13px;
+}
+
+@keyframes kanban-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.kanban-spinning {
+    animation: kanban-spin 1s linear infinite;
+}
+
+/* =========================================
+   KANBAN COLUMNS
+========================================= */
+
+.kanban-columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: stretch;
+}
+
+.kanban-column {
+    min-width: 0;
+    min-height: 480px;
+    padding: 17px;
+    background: #EDE5DC;
+    border: 1px solid #E8DED2;
+    border-radius: 13px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(41, 37, 36, 0.035);
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Individual Column Shades */
+
+.kanban-column:nth-child(1) {
+    background: #EDE5DC;
+}
+
+.kanban-column:nth-child(2) {
+    background: #E8E3DA;
+}
+
+.kanban-column:nth-child(3) {
+    background: #E5E9E1;
+}
+
+/* Column Heading */
+
+.kanban-column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 17px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid rgba(120, 113, 108, 0.18);
+}
+
+.kanban-column-header h3 {
+    margin: 0;
+    color: #292524;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+/* Task Count */
+
+.kanban-column-header span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 7px;
+    box-sizing: border-box;
+    background: #FFF0E6;
+    color: #C2410C;
+    border: 1px solid #FED7AA;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+/* =========================================
+   TASK CARD LIST
+========================================= */
+
+.kanban-card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    min-height: 350px;
+}
+
+/* =========================================
+   TASK CARDS
+========================================= */
+
+.kanban-task-card {
+    min-width: 0;
+    padding: 16px;
+    background: #FFFFFF;
+    border: 1px solid #EAE2D9;
+    border-radius: 11px;
+    box-shadow: 0 2px 6px rgba(41, 37, 36, 0.035);
+    cursor: grab;
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.kanban-task-card:hover {
+    transform: translateY(-2px);
+    border-color: #FDBA74;
+    box-shadow: 0 6px 16px rgba(41, 37, 36, 0.07);
+}
+
+.kanban-task-card:active {
+    cursor: grabbing;
+}
+
+.kanban-task-card[draggable="true"] {
+    user-select: none;
+}
+
+.kanban-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 13px;
+}
+
+.kanban-drag-icon {
+    color: #A8A29E;
+    flex-shrink: 0;
+    cursor: grab;
+}
+
+/* Priority */
+
+.kanban-priority {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    background: #FFF0E6;
+    color: #C2410C;
+    border: 1px solid #FED7AA;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+/* Task Title */
+
+.kanban-task-card h4 {
+    margin: 0 0 9px;
+    color: #292524;
+    font-size: 14px;
+    font-weight: 750;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* Description */
+
+.kanban-description {
+    margin: 0 0 14px;
+    color: #78716C;
+    font-size: 12px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+/* Project and Date Information */
+
+.kanban-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.kanban-card-info span {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #78716C;
+    font-size: 11px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.kanban-card-info svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+    color: #EA580C;
+}
+
+/* Assigned Members */
+
+.kanban-assigned {
+    padding-top: 12px;
+    border-top: 1px solid #F1ECE6;
+    color: #57534E;
+    font-size: 11px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Status Dropdown */
+
+.kanban-status-control {
+    margin-top: 15px;
+}
+
+.kanban-status-control label {
+    display: block;
+    margin-bottom: 7px;
+    color: #78716C;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.kanban-status-control select {
+    width: 100%;
+    padding: 9px 11px;
+    box-sizing: border-box;
+    background: #FFFBF7;
+    color: #292524;
+    border: 1px solid #E7E0D8;
+    border-radius: 7px;
+    outline: none;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kanban-status-control select:focus {
+    border-color: #EA580C;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.07);
+}
+
+.kanban-status-control select:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   EMPTY COLUMN
+========================================= */
+
+.kanban-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 150px;
+    padding: 20px 10px;
+    color: #A8A29E;
+    border: 1px dashed #D6CCC1;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.kanban-empty svg {
+    color: #C4B5A5;
+}
+
+.kanban-empty p {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* =========================================
+   DRAG AND DROP
+========================================= */
+
+.kanban-column.drag-over {
+    background: #FFF7ED;
+    border: 2px dashed #EA580C;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.07);
+}
+
+.kanban-column.drag-over .kanban-column-header {
+    border-bottom-color: #FDBA74;
+}
+
+.kanban-task-card.dragging {
+    opacity: 0.45;
+    transform: scale(0.97);
+    border: 2px dashed #EA580C;
+    box-shadow: none;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+    .kanban-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .kanban-page {
+        padding: 16px;
+    }
+
+    .kanban-columns {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .kanban-column {
+        min-height: 250px;
+        padding: 14px;
+    }
+
+    .kanban-card-list {
+        min-height: 140px;
+    }
+
+    .kanban-heading-content h2 {
+        font-size: 23px;
+    }
+
+    .kanban-refresh-btn {
+        padding: 10px 13px;
+    }
+
+    .kanban-header {
+        padding: 19px;
+    }
+}
+
+@media (max-width: 600px) {
+    .kanban-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .kanban-search,
+    .kanban-project-filter {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .kanban-project-filter select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .kanban-reset-filter {
+        width: fit-content;
+    }
+}
+
+@media (max-width: 400px) {
+    .kanban-page {
+        padding: 12px;
+    }
+
+    .kanban-task-card {
+        padding: 13px;
+    }
+
+    .kanban-header {
+        align-items: flex-start;
+    }
+
+    .kanban-heading-main {
+        gap: 11px;
+    }
+
+    .kanban-heading-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .kanban-heading-content h2 {
+        font-size: 20px;
+    }
+}

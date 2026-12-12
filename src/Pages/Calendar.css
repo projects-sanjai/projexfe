@@ -1,0 +1,728 @@
+
+/* =========================================
+   PROJEX - CALENDAR PAGE
+   Premium Clean - Warm Neutral Theme
+========================================= */
+
+.calendar-page {
+    width: 100%;
+    min-height: 88%;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #292524;
+    background: #FFFBF7;
+    animation: calendarFadeIn 0.35s ease;
+}
+
+@keyframes calendarFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   CALENDAR HEADER
+========================================= */
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 17px 22px;
+    margin-bottom: 16px;
+    background: #FFFFFF;
+    border: 1px solid #F5E6D3;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(41, 37, 36, 0.035);
+    flex-wrap: wrap;
+}
+
+.calendar-heading-main {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.calendar-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #FFF0E6;
+    color: #EA580C;
+    border-radius: 12px;
+}
+
+.calendar-heading-content {
+    min-width: 0;
+}
+
+.calendar-eyebrow {
+    display: block;
+    margin-bottom: 3px;
+    color: #EA580C;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.calendar-heading-content h1 {
+    margin: 0;
+    color: #292524;
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+}
+
+.calendar-heading-content p {
+    margin: 4px 0 0;
+    color: #78716C;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* =========================================
+   MONTH AND YEAR CONTROLS
+========================================= */
+
+.calendar-month-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.calendar-month-controls h2 {
+    min-width: 145px;
+    margin: 0 4px;
+    color: #292524;
+    font-size: 15px;
+    font-weight: 750;
+    text-align: center;
+}
+
+.calendar-month-controls button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background: #FFFFFF;
+    color: #57534E;
+    border: 1px solid #E7E0D8;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.calendar-month-controls button:hover {
+    background: #FFF0E6;
+    color: #EA580C;
+    border-color: #FDBA74;
+    transform: translateY(-1px);
+}
+
+/* Previous Year and Next Year */
+
+.calendar-month-controls .calendar-year-button {
+    width: 35px;
+    height: 35px;
+    background: #FFF7ED;
+    color: #C2410C;
+    border: 1px solid #FED7AA;
+}
+
+.calendar-month-controls .calendar-year-button:hover {
+    background: #EA580C;
+    color: #FFFFFF;
+    border-color: #EA580C;
+}
+
+.calendar-month-controls .calendar-today-button {
+    width: auto;
+    min-width: 62px;
+    padding: 0 13px;
+    margin-left: 3px;
+    background: #EA580C;
+    color: #FFFFFF;
+    border-color: #EA580C;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.calendar-month-controls .calendar-today-button:hover {
+    background: #C2410C;
+    color: #FFFFFF;
+    border-color: #C2410C;
+}
+
+/* =========================================
+   CALENDAR LEGEND
+========================================= */
+
+.calendar-legend {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 19px;
+    margin-bottom: 12px;
+    padding: 10px 15px;
+    background: #FFFFFF;
+    border: 1px solid #EAE2D9;
+    border-radius: 10px;
+    color: #57534E;
+    font-size: 11px;
+}
+
+.calendar-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 600;
+}
+
+.calendar-legend i {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.pending-dot {
+    background: #C58B45;
+}
+
+.progress-dot {
+    background: #8B8175;
+}
+
+.completed-dot {
+    background: #82977B;
+}
+
+.project-dot {
+    background: #EA580C;
+}
+
+/* =========================================
+   CALENDAR GRID
+========================================= */
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    overflow: hidden;
+    background: #FFFFFF;
+    border: 1px solid #E8DED2;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(41, 37, 36, 0.035);
+}
+
+/* =========================================
+   WEEKDAY HEADINGS
+========================================= */
+
+.calendar-weekday {
+    padding: 10px 6px;
+    background: #F3EEE8;
+    color: #57534E;
+    border-right: 1px solid #E8DED2;
+    border-bottom: 1px solid #E8DED2;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* =========================================
+   CALENDAR DAY
+========================================= */
+
+.calendar-day {
+    min-width: 0;
+    min-height: 90px;
+    padding: 7px;
+    overflow: hidden;
+    background: #FFFFFF;
+    border-right: 1px solid #EAE2D9;
+    border-bottom: 1px solid #EAE2D9;
+    transition: background 0.2s ease;
+    box-sizing: border-box;
+}
+
+.calendar-day:not(.empty):hover {
+    background: #FFFBF7;
+}
+
+.calendar-day.empty {
+    background: #F7F3EE;
+}
+
+.calendar-day.today {
+    background: #FFF0E6;
+}
+
+.calendar-day.today:hover {
+    background: #FFE8D8;
+}
+
+/* =========================================
+   DATE NUMBER
+========================================= */
+
+.calendar-day-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    margin-bottom: 5px;
+    color: #57534E;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.calendar-day.today .calendar-day-number {
+    background: #EA580C;
+    color: #FFFFFF;
+    box-shadow: 0 3px 8px rgba(234, 88, 12, 0.18);
+}
+
+/* =========================================
+   TASK AND PROJECT EVENTS
+========================================= */
+
+.calendar-day-items {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    max-height: 48px;
+    padding-right: 3px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.calendar-day-items::-webkit-scrollbar {
+    width: 4px;
+}
+
+.calendar-day-items::-webkit-scrollbar-thumb {
+    background: #D6CCC1;
+    border-radius: 10px;
+}
+
+.calendar-day-items::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.calendar-event {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    flex-shrink: 0;
+    padding: 4px 6px;
+    overflow: hidden;
+    background: #F3EEE8;
+    color: #57534E;
+    border: none;
+    border-left: 3px solid #C4B5A5;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 650;
+    line-height: 1.35;
+    text-align: left;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.calendar-event:hover {
+    filter: brightness(0.96);
+    transform: translateX(2px);
+}
+
+/* Pending */
+
+.calendar-event.pending {
+    background: #F3E9D9;
+    border-left-color: #C58B45;
+    color: #79552C;
+}
+
+/* In Progress */
+
+.calendar-event.in-progress {
+    background: #E8E3DA;
+    border-left-color: #8B8175;
+    color: #57534E;
+}
+
+/* Completed */
+
+.calendar-event.completed {
+    background: #E5E9E1;
+    border-left-color: #82977B;
+    color: #50634B;
+}
+
+/* Projects */
+
+.calendar-event.project-event {
+    background: #FFF0E6;
+    border-left-color: #EA580C;
+    color: #C2410C;
+}
+
+/* =========================================
+   LOADING AND ERROR
+========================================= */
+
+.calendar-loading {
+    padding: 50px 20px;
+    background: #FFFFFF;
+    color: #78716C;
+    border: 1px solid #EAE2D9;
+    border-radius: 13px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.calendar-error {
+    padding: 18px;
+    background: #FFF1ED;
+    color: #B42318;
+    border: 1px solid #F5C7BB;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* =========================================
+   CALENDAR SUMMARY
+========================================= */
+
+.calendar-summary {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 12px;
+    padding: 11px 15px;
+    background: #FFFFFF;
+    color: #78716C;
+    border: 1px solid #EAE2D9;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 550;
+}
+
+.calendar-summary svg {
+    flex-shrink: 0;
+    color: #EA580C;
+}
+
+/* =========================================
+   TASK DETAILS POPUP
+========================================= */
+
+.calendar-task-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(41, 37, 36, 0.55);
+    backdrop-filter: blur(4px);
+    animation: overlayFade 0.2s ease;
+}
+
+@keyframes overlayFade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.calendar-task-modal {
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #FFFFFF;
+    border: 1px solid #EAE2D9;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(41, 37, 36, 0.2);
+    animation: modalSlide 0.25s ease;
+}
+
+@keyframes modalSlide {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Popup heading */
+
+.calendar-task-modal-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 23px;
+    border-bottom: 1px solid #F1ECE6;
+}
+
+.calendar-task-modal-heading h2 {
+    margin: 0 0 5px;
+    color: #292524;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.calendar-task-modal-heading p {
+    margin: 0;
+    color: #78716C;
+    font-size: 12px;
+}
+
+.calendar-task-modal-heading button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: #F3EEE8;
+    color: #57534E;
+    border: 1px solid #EAE2D9;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.calendar-task-modal-heading button:hover {
+    background: #FFF0E6;
+    color: #C2410C;
+    border-color: #FDBA74;
+}
+
+/* Task details */
+
+.calendar-task-details {
+    padding: 20px 23px;
+}
+
+.calendar-task-details h3 {
+    margin: 0 0 17px;
+    color: #292524;
+    font-size: 18px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.calendar-task-detail-item {
+    display: grid;
+    grid-template-columns: 115px minmax(0, 1fr);
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid #F1ECE6;
+    font-size: 12px;
+}
+
+.calendar-task-detail-item:last-child {
+    border-bottom: none;
+}
+
+.calendar-task-detail-item > span {
+    color: #78716C;
+    font-weight: 550;
+}
+
+.calendar-task-detail-item strong {
+    color: #292524;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.calendar-task-detail-item p {
+    grid-column: 1 / -1;
+    margin: 3px 0 0;
+    color: #57534E;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* Popup status */
+
+.calendar-detail-status {
+    display: inline-flex;
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.calendar-detail-status.pending {
+    background: #F3E9D9;
+    color: #79552C;
+}
+
+.calendar-detail-status.in-progress {
+    background: #E8E3DA;
+    color: #57534E;
+}
+
+.calendar-detail-status.completed {
+    background: #E5E9E1;
+    color: #50634B;
+}
+
+/* Popup footer */
+
+.calendar-task-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 14px 23px 19px;
+    border-top: 1px solid #F1ECE6;
+}
+
+.calendar-task-modal-footer button {
+    padding: 10px 18px;
+    background: #EA580C;
+    color: #FFFFFF;
+    border: 1px solid #EA580C;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.calendar-task-modal-footer button:hover {
+    background: #C2410C;
+    border-color: #C2410C;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+    .calendar-day {
+        min-height: 90px;
+        padding: 6px;
+    }
+
+    .calendar-event {
+        padding: 4px 5px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .calendar-page {
+        padding: 14px;
+        overflow-x: auto;
+    }
+
+    .calendar-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .calendar-heading-content h1 {
+        font-size: 23px;
+    }
+
+    .calendar-month-controls {
+        width: 100%;
+        gap: 7px;
+    }
+
+    .calendar-month-controls h2 {
+        flex: 1;
+        min-width: 120px;
+        font-size: 14px;
+    }
+
+    .calendar-grid {
+        min-width: 650px;
+    }
+
+    .calendar-day {
+        min-height: 90px;
+        padding: 6px;
+    }
+
+    .calendar-day-items {
+        max-height: 48px;
+    }
+
+    .calendar-legend {
+        gap: 13px;
+        font-size: 11px;
+    }
+
+    .calendar-weekday {
+        padding: 9px 5px;
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .calendar-heading-main {
+        gap: 11px;
+    }
+
+    .calendar-heading-icon {
+        width: 45px;
+        height: 45px;
+    }
+
+    .calendar-heading-content h1 {
+        font-size: 21px;
+    }
+
+    .calendar-task-modal {
+        border-radius: 13px;
+    }
+
+    .calendar-task-modal-heading,
+    .calendar-task-details {
+        padding: 18px;
+    }
+
+    .calendar-task-detail-item {
+        grid-template-columns: 95px minmax(0, 1fr);
+        font-size: 11px;
+    }
+
+    .calendar-task-modal-footer {
+        padding: 14px 18px 18px;
+    }
+}

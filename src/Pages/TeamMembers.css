@@ -1,0 +1,1692 @@
+
+/* ========================================
+   PROJEX - TEAM MEMBERS
+   PREMIUM WARM NEUTRAL DESIGN
+======================================== */
+
+.team-page {
+    width: 100%;
+    padding: 8px 0 30px;
+    color: #292524;
+    background: #FFFBF7;
+}
+
+/* ========================================
+   PREMIUM PAGE HEADING
+======================================== */
+
+.team-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 24px;
+    margin-bottom: 25px;
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBF7 100%);
+    border: 1px solid #EDE4DA;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(41, 37, 36, 0.045);
+}
+
+.team-heading-main {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+}
+
+.team-heading-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFF0E6;
+    color: #EA580C;
+    border-radius: 14px;
+}
+
+.team-heading-content {
+    min-width: 0;
+}
+
+.team-eyebrow {
+    display: block;
+    color: #EA580C;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
+}
+
+.team-heading h1 {
+    color: #292524;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    margin: 0;
+}
+
+.team-heading p {
+    color: #78716C;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 6px 0 0;
+}
+
+/* Invite button */
+
+.add-member-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 17px;
+    background: #EA580C;
+    color: #FFFFFF;
+    border: 1px solid #EA580C;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(234, 88, 12, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease,
+        background 0.25s ease, border-color 0.25s ease;
+}
+
+.add-member-btn:hover {
+    background: #C2410C;
+    border-color: #C2410C;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(234, 88, 12, 0.24);
+}
+
+.add-member-btn svg {
+    transition: transform 0.25s ease;
+}
+
+.add-member-btn:hover svg {
+    transform: translateX(3px);
+}
+
+.add-member-btn:active {
+    transform: translateY(-1px) scale(0.97);
+    box-shadow: 0 3px 8px rgba(234, 88, 12, 0.18);
+}
+
+.add-member-btn:focus-visible {
+    outline: 3px solid rgba(234, 88, 12, 0.25);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   TEAM STATISTICS
+======================================== */
+
+.team-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.team-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 20px;
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBF7 100%);
+    border: 1px solid #EDE4DA;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(41, 37, 36, 0.035);
+    transition: transform 0.22s ease, box-shadow 0.22s ease,
+        border-color 0.22s ease;
+}
+
+.team-stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #DCCABD;
+    box-shadow: 0 10px 24px rgba(41, 37, 36, 0.075);
+}
+
+.team-stat-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.stat-orange .team-stat-icon {
+    background: #FFF0E6;
+    color: #EA580C;
+}
+
+.stat-green .team-stat-icon {
+    background: #E6EFE5;
+    color: #477A50;
+}
+
+.stat-blue .team-stat-icon {
+    background: #E8EDF2;
+    color: #52718C;
+}
+
+.stat-purple .team-stat-icon {
+    background: #EEE9F2;
+    color: #80658E;
+}
+
+.team-stat-content {
+    min-width: 0;
+}
+
+.team-stat-content > span {
+    display: block;
+    color: #78716C;
+    font-size: 12px;
+    font-weight: 550;
+    margin-bottom: 5px;
+}
+
+.team-stat-content h3 {
+    font-size: 25px;
+    font-weight: 750;
+    color: #292524;
+    line-height: 1.2;
+    margin: 0 0 5px;
+}
+
+.team-stat-content small {
+    display: block;
+    color: #A8A29E;
+    font-size: 10px;
+}
+
+/* ========================================
+   ADD / EDIT FORM
+======================================== */
+
+.member-form {
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBF7 100%);
+    border: 1px solid #EDE4DA;
+    border-radius: 16px;
+    padding: 26px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 20px rgba(41, 37, 36, 0.045);
+    transform-origin: top center;
+    animation: inviteSlideDown 0.4s ease both;
+}
+
+@keyframes inviteSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-18px) scale(0.99);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.member-form-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 20px;
+    margin-bottom: 23px;
+    border-bottom: 1px solid #EAE2D9;
+}
+
+.member-form-heading h3 {
+    font-size: 20px;
+    font-weight: 750;
+    color: #292524;
+    margin: 0 0 7px;
+}
+
+.member-form-heading p {
+    color: #78716C;
+    font-size: 12px;
+    margin: 0;
+}
+
+.form-eyebrow,
+.profile-label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #EA580C;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1.3px;
+    margin-bottom: 9px;
+}
+
+.member-form-heading .form-eyebrow {
+    margin-bottom: 7px;
+}
+
+.close-member-form,
+.member-profile-close {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 9px;
+    background: #F0EBE3;
+    color: #78716C;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.close-member-form:hover,
+.member-profile-close:hover {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+.member-form form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px 23px;
+}
+
+.member-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.member-input-group > label {
+    font-size: 12px;
+    font-weight: 650;
+    color: #44403C;
+}
+
+.member-input-group > label span {
+    color: #EA580C;
+}
+
+.member-input-group input,
+.member-input-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #E5D8C9;
+    border-radius: 9px;
+    background: #FFFFFF;
+    color: #292524;
+    font-size: 13px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.member-input-group input::placeholder {
+    color: #A8A29E;
+}
+
+.member-input-group input:focus,
+.member-input-group select:focus {
+    border-color: #EA580C;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.10);
+}
+
+.member-input-group .input-error {
+    border-color: #DC2626;
+    background: #FEF2F2;
+}
+
+.member-input-group .input-error:focus {
+    border-color: #DC2626;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.10);
+}
+
+.field-error {
+    color: #DC2626;
+    font-size: 11px;
+    font-weight: 550;
+}
+
+/* Project selection */
+
+.project-field {
+    grid-column: 1 / -1;
+}
+
+.project-field-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.project-field-heading label {
+    display: block;
+    color: #44403C;
+    font-size: 12px;
+    font-weight: 650;
+    margin-bottom: 5px;
+}
+
+.project-field-heading p {
+    color: #A8A29E;
+    font-size: 11px;
+    margin: 0;
+}
+
+.project-selected-badge {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #FFF0E6;
+    color: #C2410C;
+    font-size: 11px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.member-project-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    padding: 13px;
+    border: 1px solid #EDE4DA;
+    border-radius: 10px;
+    background: #F3EEE7;
+    max-height: 190px;
+    overflow-y: auto;
+}
+
+.member-project-option {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 12px;
+    background: #FFFBF7;
+    border: 1px solid #EDE4DA;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.member-project-option:hover {
+    border-color: #FDBA74;
+    background: #FFF5EA;
+}
+
+.member-project-option.selected {
+    border-color: #EA580C;
+    background: #FFF0E6;
+}
+
+.member-project-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.project-checkmark {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #D6D3D1;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.member-project-option.selected .project-checkmark {
+    background: #EA580C;
+    border-color: #EA580C;
+}
+
+.project-option-name {
+    color: #57534E;
+    font-size: 12px;
+    font-weight: 550;
+    overflow-wrap: anywhere;
+}
+
+.member-project-option.selected .project-option-name {
+    color: #C2410C;
+    font-weight: 650;
+}
+
+.no-project-options {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 17px;
+    border: 1px dashed #D6D3D1;
+    border-radius: 9px;
+    color: #78716C;
+    font-size: 12px;
+    background: #FFFBF7;
+}
+
+.no-project-options svg {
+    color: #EA580C;
+    flex-shrink: 0;
+}
+
+/* Form buttons */
+
+.member-form-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 19px;
+    border-top: 1px solid #EAE2D9;
+}
+
+.cancel-member-btn,
+.save-member-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 125px;
+    padding: 11px 18px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.cancel-member-btn {
+    background: #FFFFFF;
+    border: 1px solid #E5D8C9;
+    color: #57534E;
+}
+
+.cancel-member-btn:hover {
+    background: #F3EEE7;
+}
+
+.save-member-btn {
+    background: #EA580C;
+    border: 1px solid #EA580C;
+    color: #FFFFFF;
+}
+
+.save-member-btn:hover {
+    background: #C2410C;
+    border-color: #C2410C;
+}
+
+.save-member-btn:disabled,
+.cancel-member-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   TEAM DIRECTORY - PREMIUM WARM PANEL
+======================================== */
+
+.team-directory {
+    margin-top: 8px;
+    padding: 24px;
+    background: #F8F5F0;
+    border: 1px solid #E3D8CB;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(41, 37, 36, 0.045);
+}
+
+.directory-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.directory-heading h2 {
+    color: #292524;
+    font-size: 19px;
+    font-weight: 800;
+    margin: 0 0 6px;
+}
+
+.directory-heading p {
+    color: #78716C;
+    font-size: 12px;
+    margin: 0;
+}
+
+.directory-count {
+    padding: 7px 12px;
+    border: 1px solid #E5D8C9;
+    border-radius: 20px;
+    color: #C2410C;
+    background: #FFF0E6;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* ========================================
+   SEARCH AND FILTER TOOLBAR
+======================================== */
+
+.team-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 20px 0 22px;
+}
+
+.team-search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    gap: 11px;
+    padding: 0 14px;
+    background: #FFFBF7;
+    border: 1px solid #EDE4DA;
+    border-radius: 10px;
+    color: #A8A29E;
+    transition: 0.2s ease;
+}
+
+.team-search:focus-within {
+    border-color: #EA580C;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.09);
+}
+
+.team-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #292524;
+    font-size: 12px;
+}
+
+.team-search input::placeholder {
+    color: #A8A29E;
+}
+
+.team-role-filter {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 12px;
+    border: 1px solid #EDE4DA;
+    border-radius: 10px;
+    background: #FFFBF7;
+    color: #78716C;
+}
+
+.team-role-filter select {
+    max-width: 190px;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #57534E;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* ========================================
+   TEAM MEMBER CARDS - PREMIUM PROJECTS STYLE
+======================================== */
+
+.team-members-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.team-member-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 21px;
+    overflow: hidden;
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBF7 100%);
+    border: 1px solid #EDE4DA;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(41, 37, 36, 0.035);
+    transition: transform 0.22s ease, box-shadow 0.22s ease,
+        border-color 0.22s ease;
+}
+
+.team-member-card:hover {
+    transform: translateY(-5px);
+    border-color: #DCCABD;
+    box-shadow: 0 10px 24px rgba(41, 37, 36, 0.075);
+}
+
+.team-member-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #EA580C;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: 0.22s ease;
+}
+
+.team-member-card:hover::before {
+    transform: scaleX(1);
+}
+
+.team-member-card:focus-visible {
+    outline: 3px solid rgba(234, 88, 12, 0.3);
+    outline-offset: 3px;
+}
+
+.member-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.member-avatar {
+    position: relative;
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 17px;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.member-avatar img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+.avatar-orange {
+    background: #FFEDD5;
+    color: #C2410C;
+}
+
+.avatar-blue {
+    background: #E8EDF2;
+    color: #52718C;
+}
+
+.avatar-purple {
+    background: #EEE9F2;
+    color: #80658E;
+}
+
+.avatar-green {
+    background: #E6EFE5;
+    color: #477A50;
+}
+
+.member-card-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.edit-member-btn,
+.delete-member-btn {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.edit-member-btn {
+    background: #FFF0E6;
+    color: #EA580C;
+}
+
+.edit-member-btn:hover {
+    background: #FFEDD5;
+    border-color: #FED7AA;
+}
+
+.delete-member-btn {
+    background: #FEF2F2;
+    color: #DC2626;
+}
+
+.delete-member-btn:hover {
+    background: #FEE2E2;
+    border-color: #FECACA;
+}
+
+/* Member details */
+
+.member-info h3 {
+    color: #292524;
+    font-size: 16px;
+    font-weight: 750;
+    margin: 0 0 9px;
+    overflow-wrap: anywhere;
+}
+
+.member-role {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 7px;
+    background: #FFF0E6;
+    color: #C2410C;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.member-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    color: #78716C;
+    font-size: 11px;
+    margin-top: 12px;
+    min-width: 0;
+}
+
+.member-detail svg {
+    flex-shrink: 0;
+    color: #A8A29E;
+}
+
+.member-detail span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+/* Project tags */
+
+.member-project-tags {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-height: 25px;
+    margin-top: 15px;
+}
+
+.member-project-tags span {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 5px 8px;
+    border: 1px solid #EAE2D9;
+    border-radius: 6px;
+    background: #F3EEE7;
+    color: #57534E;
+    font-size: 10px;
+    font-weight: 550;
+}
+
+.member-project-tags .unassigned-tag {
+    background: #F0EBE3;
+    color: #78716C;
+}
+
+.member-project-tags .more-projects {
+    background: #FFF0E6;
+    color: #C2410C;
+    border-color: #FED7AA;
+}
+
+/* View profile */
+
+.view-member-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: auto;
+    padding: 10px;
+    border: 1px solid #E5D8C9;
+    border-radius: 9px;
+    background: #F3EEE7;
+    color: #C2410C;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.view-member-btn:hover {
+    background: #FFF0E6;
+    border-color: #FDBA74;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.no-members {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    background: #FFFBF7;
+    border: 1px dashed #D6C9B9;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.empty-team-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: #FFF0E6;
+    color: #EA580C;
+    margin-bottom: 16px;
+}
+
+.no-members h3 {
+    color: #292524;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.no-members p {
+    max-width: 350px;
+    color: #A8A29E;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.no-members button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 18px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #EA580C;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.no-members button:hover {
+    background: #C2410C;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(234, 88, 12, 0.18);
+}
+
+.no-members button:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* ========================================
+   PAGINATION
+======================================== */
+
+.team-pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    padding: 18px 0 5px;
+    margin-top: 8px;
+}
+
+.pagination-info {
+    color: #78716C;
+    font-size: 11px;
+}
+
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pagination-controls button {
+    min-width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 9px;
+    border: 1px solid #EDE4DA;
+    border-radius: 8px;
+    background: #FFFBF7;
+    color: #57534E;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+    border-color: #FDBA74;
+    color: #EA580C;
+}
+
+.pagination-controls button.active {
+    background: #EA580C;
+    border-color: #EA580C;
+    color: #FFFFFF;
+}
+
+.pagination-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   MEMBER PROFILE MODAL
+======================================== */
+
+.member-profile-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(28, 25, 23, 0.62);
+    backdrop-filter: blur(4px);
+}
+
+.member-profile-modal {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    border: 1px solid #EDE4DA;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBF7 100%);
+    box-shadow: 0 25px 65px rgba(0, 0, 0, 0.2);
+    animation: profilePopup 0.22s ease;
+}
+
+@keyframes profilePopup {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.member-profile-close {
+    position: absolute;
+    top: 17px;
+    right: 17px;
+}
+
+.member-profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 0 22px;
+    border-bottom: 1px solid #EAE2D9;
+    text-align: center;
+}
+
+.member-profile-avatar {
+    position: relative;
+    width: 88px;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 4px solid #FFF0E6;
+    border-radius: 25px;
+    background: #FFEDD5;
+    color: #C2410C;
+    font-size: 30px;
+    font-weight: 750;
+    margin-bottom: 16px;
+}
+
+.member-profile-avatar img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-label {
+    font-size: 9px;
+    margin-bottom: 8px;
+}
+
+.member-profile-header h2 {
+    color: #292524;
+    font-size: 21px;
+    font-weight: 750;
+    margin: 0 0 9px;
+}
+
+.member-profile-header .member-role {
+    margin-bottom: 0;
+}
+
+.member-profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 23px 0;
+}
+
+.member-profile-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+}
+
+.profile-detail-icon {
+    width: 37px;
+    height: 37px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #FFF0E6;
+    color: #EA580C;
+}
+
+.member-profile-detail > div:last-child {
+    min-width: 0;
+}
+
+.member-profile-detail strong {
+    display: block;
+    color: #57534E;
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.member-profile-detail span {
+    display: block;
+    color: #78716C;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.profile-modal-actions {
+    padding-top: 17px;
+    border-top: 1px solid #EAE2D9;
+}
+
+.profile-modal-actions button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px;
+    border: 1px solid #EA580C;
+    border-radius: 9px;
+    background: #EA580C;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.profile-modal-actions button:hover {
+    background: #C2410C;
+    border-color: #C2410C;
+}
+
+/* ========================================
+   WORKSPACE INVITATION PANEL
+======================================== */
+
+.workspace-invite-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 23px;
+    margin-bottom: 25px;
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBF7 100%);
+    border: 1px solid #EDE4DA;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(41, 37, 36, 0.035);
+}
+
+.workspace-invite-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.workspace-invite-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: #FFF0E6;
+    color: #EA580C;
+}
+
+.workspace-panel-eyebrow {
+    display: block;
+    color: #EA580C;
+    font-size: 9px;
+    font-weight: 750;
+    letter-spacing: 1.2px;
+    margin-bottom: 6px;
+}
+
+.workspace-invite-content h2 {
+    color: #292524;
+    font-size: 17px;
+    font-weight: 750;
+    margin: 0 0 6px;
+    overflow-wrap: anywhere;
+}
+
+.workspace-invite-content p {
+    max-width: 470px;
+    color: #78716C;
+    font-size: 11px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.workspace-code-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.workspace-code-display {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 15px;
+    border: 1px dashed #D8B99F;
+    border-radius: 9px;
+    background: #F3EEE7;
+}
+
+.workspace-code-display span {
+    color: #A8A29E;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.workspace-code-display strong {
+    color: #C2410C;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.copy-workspace-code-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 15px;
+    border: 1px solid #EA580C;
+    border-radius: 9px;
+    background: #EA580C;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 650;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.copy-workspace-code-btn:hover:not(:disabled) {
+    background: #C2410C;
+    border-color: #C2410C;
+}
+
+.copy-workspace-code-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   PENDING INVITATIONS
+======================================== */
+
+.pending-invitations-section {
+    margin: 8px 0 32px;
+    padding: 22px;
+    border: 1px solid #EDE4DA;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFFBF7 100%);
+    box-shadow: 0 3px 12px rgba(41, 37, 36, 0.035);
+}
+
+.pending-invitations-section .directory-heading {
+    margin-bottom: 18px;
+}
+
+.refresh-invitations-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 12px;
+    border: 1px solid #EDE4DA;
+    border-radius: 8px;
+    background: #FFFBF7;
+    color: #57534E;
+    font-size: 11px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.refresh-invitations-btn:hover {
+    border-color: #FDBA74;
+    background: #FFF0E6;
+    color: #EA580C;
+}
+
+.invitations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.invitation-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #EDE4DA;
+    border-radius: 10px;
+    background: #F8F5F0;
+    transition: 0.2s ease;
+}
+
+.invitation-card:hover {
+    border-color: #DCCABD;
+    background: #F3EEE7;
+}
+
+.invitation-card-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #FFF0E6;
+    color: #EA580C;
+}
+
+.invitation-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    min-width: 0;
+}
+
+.invitation-card-info strong {
+    color: #292524;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.invitation-card-info > span {
+    color: #78716C;
+    font-size: 11px;
+}
+
+.invitation-card-info small {
+    color: #A8A29E;
+    font-size: 10px;
+}
+
+.invitation-card-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.invitation-card-meta > small {
+    color: #A8A29E;
+    font-size: 10px;
+}
+
+.invitation-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.invitation-status.pending {
+    background: #F7EEDB;
+    color: #98651C;
+}
+
+.invitation-status.expired {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+.invitations-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 75px;
+    padding: 18px;
+    border: 1px dashed #D6C9B9;
+    border-radius: 10px;
+    background: #FFFBF7;
+    color: #A8A29E;
+    font-size: 12px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1200px) {
+    .team-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .team-members-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .workspace-invite-panel {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .workspace-code-area {
+        width: 100%;
+    }
+
+    .workspace-code-display {
+        flex: 1;
+    }
+}
+
+@media (max-width: 750px) {
+    .team-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 17px;
+    }
+
+    .team-heading-main {
+        align-items: flex-start;
+    }
+
+    .team-heading-icon {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+    }
+
+    .team-heading h1 {
+        font-size: 23px;
+    }
+
+    .add-member-btn {
+        width: 100%;
+    }
+
+    .team-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .team-role-filter {
+        min-height: 43px;
+    }
+
+    .team-role-filter select {
+        width: 100%;
+        max-width: none;
+    }
+
+    .member-project-options {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .team-directory {
+        padding: 17px;
+    }
+}
+
+@media (max-width: 600px) {
+    .team-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .team-stat-card {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .team-stat-icon {
+        width: 39px;
+        height: 39px;
+    }
+
+    .team-stat-content h3 {
+        font-size: 21px;
+    }
+
+    .team-stat-content small {
+        font-size: 9px;
+    }
+
+    .team-members-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .member-form {
+        padding: 19px;
+    }
+
+    .member-form form {
+        grid-template-columns: 1fr;
+    }
+
+    .project-field {
+        grid-column: auto;
+    }
+
+    .member-form-buttons {
+        flex-direction: column-reverse;
+    }
+
+    .save-member-btn,
+    .cancel-member-btn {
+        width: 100%;
+    }
+
+    .directory-heading {
+        align-items: flex-start;
+    }
+
+    .team-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .workspace-invite-panel {
+        padding: 17px;
+    }
+
+    .workspace-invite-content {
+        align-items: flex-start;
+    }
+
+    .workspace-invite-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .workspace-code-area {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .copy-workspace-code-btn {
+        width: 100%;
+    }
+
+    .pending-invitations-section {
+        padding: 16px;
+    }
+
+    .invitation-card {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .invitation-card-info {
+        flex-basis: calc(100% - 55px);
+    }
+
+    .invitation-card-meta {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding-left: 52px;
+    }
+
+    .pending-invitations-section .directory-heading {
+        align-items: flex-start;
+    }
+
+    .refresh-invitations-btn {
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .team-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .member-project-options {
+        grid-template-columns: 1fr;
+    }
+
+    .team-heading h1 {
+        font-size: 21px;
+    }
+
+    .member-profile-modal {
+        padding: 22px;
+    }
+
+    .team-directory {
+        padding: 14px;
+    }
+
+    .directory-heading h2 {
+        font-size: 16px;
+    }
+}
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .add-member-btn,
+    .add-member-btn svg,
+    .member-form,
+    .no-members button,
+    .team-stat-card,
+    .team-member-card,
+    .team-member-card::before {
+        animation: none;
+        transition: none;
+    }
+}
