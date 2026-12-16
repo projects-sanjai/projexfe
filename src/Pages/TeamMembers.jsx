@@ -19,7 +19,8 @@ import {
     Copy,
     Clock,
     Send,
-    RefreshCw
+    RefreshCw,
+    Check
 } from 'lucide-react'
 
 import './TeamMembers.css'
@@ -59,6 +60,9 @@ function TeamMembers({ projects = [], members = [], setMembers }) {
     const [saving, setSaving] = useState(false)
 
     const [workspace, setWorkspace] = useState(null)
+    const [editingWorkspaceName, setEditingWorkspaceName] = useState(false)
+    const [workspaceNameDraft, setWorkspaceNameDraft] = useState('')
+    const [savingWorkspaceName, setSavingWorkspaceName] = useState(false)
     const [invitations, setInvitations] = useState([])
     const [loadingWorkspace, setLoadingWorkspace] = useState(true)
     const [loadingInvitations, setLoadingInvitations] = useState(true)
@@ -393,6 +397,44 @@ function TeamMembers({ projects = [], members = [], setMembers }) {
         }
     }
 
+    const beginWorkspaceRename = () => {
+        setWorkspaceNameDraft(workspace?.name || '')
+        setEditingWorkspaceName(true)
+    }
+
+    const cancelWorkspaceRename = () => {
+        setEditingWorkspaceName(false)
+        setWorkspaceNameDraft('')
+    }
+
+    const saveWorkspaceName = async event => {
+        event.preventDefault()
+
+        const name = workspaceNameDraft.trim()
+
+        if (!name || name.length > 80) {
+            toast.error('Workspace name must be between 1 and 80 characters.')
+            return
+        }
+
+        try {
+            setSavingWorkspaceName(true)
+
+            const response = await API.put('/users/workspace', { name })
+
+            setWorkspace(response.data)
+            setEditingWorkspaceName(false)
+            toast.success('Workspace name updated.')
+        } catch (error) {
+            toast.error(
+                error.response?.data?.message ||
+                'Could not update workspace name.'
+            )
+        } finally {
+            setSavingWorkspaceName(false)
+        }
+    }
+
     const formatDate = date => {
         if (!date) return 'Not available'
 
@@ -529,11 +571,64 @@ function TeamMembers({ projects = [], members = [], setMembers }) {
                             YOUR WORKSPACE
                         </span>
 
-                        <h2>
-                            {loadingWorkspace
-                                ? 'Loading workspace...'
-                                : workspace?.name || 'Workspace'}
-                        </h2>
+                        <div className="workspace-name-row">
+                            {editingWorkspaceName ? (
+                                <form
+                                    className="workspace-rename-form"
+                                    onSubmit={saveWorkspaceName}
+                                >
+                                    <input
+                                        type="text"
+                                        value={workspaceNameDraft}
+                                        onChange={event =>
+                                            setWorkspaceNameDraft(event.target.value)
+                                        }
+                                        maxLength={80}
+                                        aria-label="Workspace name"
+                                        autoFocus
+                                        disabled={savingWorkspaceName}
+                                    />
+
+                                    <button
+                                        type="submit"
+                                        className="workspace-rename-save"
+                                        disabled={savingWorkspaceName}
+                                    >
+                                        <Check size={15} />
+                                        Save
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        className="workspace-rename-cancel"
+                                        onClick={cancelWorkspaceRename}
+                                        disabled={savingWorkspaceName}
+                                    >
+                                        Cancel
+                                    </button>
+                                </form>
+                            ) : (
+                                <>
+                                    <h2>
+                                        {loadingWorkspace
+                                            ? 'Loading workspace...'
+                                            : workspace?.name || 'Workspace'}
+                                    </h2>
+
+                                    {!loadingWorkspace && workspace && (
+                                        <button
+                                            type="button"
+                                            className="workspace-rename-trigger"
+                                            onClick={beginWorkspaceRename}
+                                            aria-label="Rename workspace"
+                                        >
+                                            <Pencil size={14} />
+                                            Rename
+                                        </button>
+                                    )}
+                                </>
+                            )}
+                        </div>
 
                         <p>
                             Share this code with people you want to join

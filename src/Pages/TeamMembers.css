@@ -1239,12 +1239,83 @@
     margin-bottom: 6px;
 }
 
+.workspace-name-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+
 .workspace-invite-content h2 {
     color: #292524;
     font-size: 17px;
     font-weight: 750;
-    margin: 0 0 6px;
+    margin: 0;
     overflow-wrap: anywhere;
+}
+
+.workspace-rename-trigger,
+.workspace-rename-save,
+.workspace-rename-cancel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 6px 9px;
+    border: 1px solid #E7D7C8;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #78716C;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.workspace-rename-trigger:hover,
+.workspace-rename-cancel:hover:not(:disabled) {
+    border-color: #EA580C;
+    color: #C2410C;
+}
+
+.workspace-rename-form {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.workspace-rename-form input {
+    width: min(240px, 100%);
+    padding: 8px 10px;
+    border: 1px solid #D6C7B8;
+    border-radius: 7px;
+    color: #292524;
+    font: inherit;
+    font-size: 12px;
+}
+
+.workspace-rename-form input:focus {
+    outline: 2px solid rgba(234, 88, 12, 0.2);
+    border-color: #EA580C;
+}
+
+.workspace-rename-save {
+    border-color: #EA580C;
+    background: #EA580C;
+    color: #FFFFFF;
+}
+
+.workspace-rename-save:hover:not(:disabled) {
+    border-color: #C2410C;
+    background: #C2410C;
+}
+
+.workspace-rename-save:disabled,
+.workspace-rename-cancel:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
 }
 
 .workspace-invite-content p {
